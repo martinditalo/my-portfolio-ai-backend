@@ -39,6 +39,7 @@ Create a .env file in the root directory and add the following:
 GEMINI_API_KEY=your_api_key
 PORT=5000
 FRONTEND_ORIGINS=http://localhost:3000,https://martinditalo.vercel.app
+
 Running the Project
 
 Development mode:
