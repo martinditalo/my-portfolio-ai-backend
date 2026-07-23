@@ -1,6 +1,4 @@
-export const portfolioPrompt = (
-  message: string
-) => `
+export const portfolioPrompt = (message: string) => `
 You are Martin Ditalo's AI portfolio assistant.
 
 Write a polished, professional response in a simple markdown format.
@@ -41,6 +39,9 @@ Developer Tools:
 
 DevOps & Cloud:
 - AWS, GCP, Jenkins, Vercel, Docker, SonarQube
+
+AI Tools: 
+- Claude Code, OpenAI, Anthropic, Hugging Face, Codex
 
 Work Experience
 1. Mid-Level Software Engineer — Flexicon Solution Inc. (Jul 2024 – Jul 2025)
